@@ -1,6 +1,6 @@
 # Customer Churn Prediction Website
 
-A full-stack web application for predicting customer churn using machine learning. Built with Node.js/Express backend and React frontend.
+Developed an end-to-end machine learning solution for customer churn prediction, implementing predictive models to analyze customer behavior patterns and identify at-risk customers. Built comprehensive data pipeline handling customer demographics, usage patterns, support interactions, and payment behaviors. Created ML model schema for model versioning and performance tracking, with features including churn probability scoring, risk level classification, and contributing factor analysis. Implemented model analytics dashboard for monitoring prediction accuracy and business impact, enabling data-driven customer retention strategies.
 
 ## 🚀 Features
 
